@@ -132,30 +132,45 @@ export function PanoramaShell() {
   return (
     <div className="relative w-full h-screen flex items-center justify-center z-10">
       <PanoramaViewer floors={floors} activeFloor={activeFloor} activeTime={activeTime} onReady={handleReady} />
-      {/* Fixed top overlay logos */}
-      <div className="fixed left-0 right-0 top-4 z-30 pointer-events-none px-4 md:px-8 flex items-start justify-between">
-        {/* Left: Logo 1 */}
-        <img
-          src="/logo1.png"
-          alt="Left Logo"
-          className="h-12 md:h-16 w-auto object-contain drop-shadow-md"
-        />
-
-        {/* Center: Logo 2 */}
-        <div className="absolute left-1/2 -translate-x-1/2 top-0 md:-top-2">
+      {/* Brand Logos - Top Left */}
+      <div className="fixed top-0 left-0 z-30 pointer-events-none px-6 md:px-12 pt-8 md:pt-12 pb-10">
+        <div className="flex items-center gap-4 md:gap-8">
           <img
-            src="/logo2.png"
-            alt="Center Logo"
-            className="h-16 md:h-24 w-auto object-contain drop-shadow-xl"
+            src="/logo-ashwin-sheth-white.svg"
+            alt="Ashwin Sheth Group"
+            className="object-contain drop-shadow-2xl h-10 md:h-16 w-auto transition-all duration-300"
+          />
+          <span className="text-white/30 text-xl md:text-3xl font-light">&</span>
+          <img
+            src="/logo-ym-infra-white.svg"
+            alt="YM Infra"
+            className="object-contain drop-shadow-2xl h-10 md:h-16 w-auto transition-all duration-300"
           />
         </div>
+      </div>
 
-        {/* Right: Logo 3 */}
+      {/* Center Logo - One Marina */}
+      <div className="fixed left-0 right-0 pointer-events-none z-30 flex justify-center top-6 md:top-8">
         <img
-          src="/logo3.png"
-          alt="Right Logo"
-          className="h-12 md:h-16 w-auto object-contain drop-shadow-md"
+          src="/logo2.png"
+          alt="One Marina"
+          className="object-contain drop-shadow-2xl h-24 md:h-40 w-auto"
         />
+      </div>
+
+      {/* RERA Registration - Top Right */}
+      <div className="fixed top-0 right-0 z-30 pointer-events-none px-6 md:px-12 pt-6 md:pt-10">
+        <div className="bg-slate-900/80 backdrop-blur-xl rounded-xl md:rounded-2xl px-4 py-3 md:px-6 md:py-4 border border-white/10 shadow-2xl flex flex-col items-end text-white text-right">
+          <p className="text-[9px] md:text-[11px] font-medium tracking-tight opacity-90 mb-0">
+            MahaRERA Registration No.:
+          </p>
+          <p className="text-xl md:text-3xl font-light tracking-tight leading-none mb-1">
+            P51900019619
+          </p>
+          <p className="text-[8px] md:text-[10px] font-medium opacity-80">
+            maharera.mahaonline.gov.in
+          </p>
+        </div>
       </div>
       <UnifiedControls
         activeFloor={activeFloor}

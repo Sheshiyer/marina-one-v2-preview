@@ -7,14 +7,9 @@ type LogoProps = {
 export function Logo({ className }: LogoProps) {
   return (
     <img
-      src="/AshwinShethFinalLogo.svg"
+      src="/logo-ashwin-sheth-white.svg"
       alt="Ashwin Sheth Group"
-      width={160}
-      height={44}
-      loading="lazy"
-      decoding="async"
-      style={{ height: "auto" }}
-      className={className ?? "object-contain"}
+      className={className ?? "object-contain drop-shadow-2xl h-10 md:h-16 w-auto transition-all duration-300"}
     />
   );
 }
